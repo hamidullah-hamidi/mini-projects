@@ -1,0 +1,33 @@
+# فایل‌های سیستمی و محیط توسعه
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.tmp
+
+# فایل‌های پیکربندی و اطلاعات حساس
+.env
+.env.*
+config.php
+db.php
+
+# پوشه‌های کش و آپلود
+cache/
+uploads/
+storage/
+tmp/
+sessions/
+
+# Vendor (برای Composer)
+vendor/
+
+# Node.js (اگه front استفاده کرده باشی)
+node_modules/
+
+# فایل‌های IDE مثل VS Code یا PHPStorm
+.vscode/
+.idea/
+
+# فایل‌های مربوط به تست یا debug
+phpunit.xml
+coverage/

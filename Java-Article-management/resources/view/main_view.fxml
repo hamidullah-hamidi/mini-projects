@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="controller.MainController"
+      spacing="15" alignment="CENTER" prefWidth="800">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <TableView fx:id="tableView" prefHeight="300" prefWidth="580">
+        <columns>
+            <TableColumn fx:id="colNumber" text="ID" prefWidth="50"/>
+            <TableColumn fx:id="colTitle" text="Article Title" prefWidth="180"/>
+            <TableColumn fx:id="colContent" text="Article Content" prefWidth="350"/>
+        </columns>
+    </TableView>
+    <HBox spacing="20" alignment="CENTER">
+        <Button text="Add" onAction="#onAdd" minWidth="80" style="-fx-font-weight: bold;"/>
+        <Button text="Delete" onAction="#onDelete" minWidth="80" style="-fx-font-weight: bold;"/>
+        <Button text="Update" onAction="#onUpdate" minWidth="80" style="-fx-font-weight: bold;"/>
+    </HBox>
+</VBox>
